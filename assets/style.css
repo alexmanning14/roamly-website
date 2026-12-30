@@ -1403,6 +1403,8 @@ section { padding: 100px 0; }
 }
 
 .footer-links {
+  flex-wrap: wrap;
+  justify-content: center;
   display: flex;
   gap: 24px;
 }
